@@ -17,7 +17,7 @@
 #### - :candy: Candy Crush turned into a [React app][candycrush] :lollipop:
 #### - :whale2: Latest containers on [Docker Hub][dockerhub] :package:
 #### - :cd: Download the [Superklok discography][downloadMusic] :loud_sound:
-#### - :dvd: Comercially license [Superklok Music][buyMusic] :dollar:
+#### - :dvd: Commercially license [Superklok Music][buyMusic] :dollar:
 
 <br />
 
