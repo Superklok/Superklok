@@ -1,6 +1,7 @@
 # :boom: Welcome to Superklok Labs! :dash:
 
 ### :rocket: Ace coding interviews with this [FREE JavaScript Course][LearnJavaScript] :100:
+### :tv: Try the [BEST 4K video player][UltraMPV] in the world! :computer:
 <br />
 
 ## :derelict_house: Take a peek at a few experiments while you're here:
@@ -15,7 +16,8 @@
 #### - :milky_way: Sample web design [portfolio site][trevmorin] :stars:
 #### - :candy: Candy Crush turned into a [React app][candycrush] :lollipop:
 #### - :whale2: Latest containers on [Docker Hub][dockerhub] :package:
-#### - :cd: Download the [Superklok discography][superklok] :loud_sound:
+#### - :cd: Download the [Superklok discography][downloadMusic] :loud_sound:
+#### - :dvd: Comercially license [Superklok Music][buyMusic] :dollar:
 
 <br />
 
@@ -33,7 +35,7 @@
 
 ###### Deployment Tools & Services
 
-[<img src="https://img.shields.io/badge/kubernetes-326ce5.svg?&style=for-the-badge&logo=kubernetes&logoColor=white" />][kubernetes] [<img src="https://img.shields.io/badge/Docker-2CA5E0?style=for-the-badge&logo=docker&logoColor=white" />][docker] [<img src="https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white" />][nginx] [<img src="https://img.shields.io/static/v1?style=for-the-badge&message=Let%E2%80%99s+Encrypt&color=003A70&logo=Let%E2%80%99s+Encrypt&logoColor=FFFFFF&label=" />][letsencrypt] [<img src="https://img.shields.io/static/v1?style=for-the-badge&message=Vultr&color=007BFC&logo=Vultr&logoColor=FFFFFF&label=" />][vultr] [<img src="https://img.shields.io/badge/Amazon_AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white" />][aws]
+[<img src="https://img.shields.io/badge/kubernetes-326ce5.svg?&style=for-the-badge&logo=kubernetes&logoColor=white" />][kubernetes] [<img src="https://img.shields.io/badge/Docker-2CA5E0?style=for-the-badge&logo=docker&logoColor=white" />][docker] [<img src="https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white" />][nginx] [<img src="https://img.shields.io/static/v1?style=for-the-badge&message=Let%E2%80%99s+Encrypt&color=003A70&logo=Let%E2%80%99s+Encrypt&logoColor=FFFFFF&label=" />][letsencrypt] [<img src="https://img.shields.io/static/v1?style=for-the-badge&message=Vultr&color=007BFC&logo=Vultr&logoColor=FFFFFF&label=" />][vultr] [<img src="https://img.shields.io/badge/Amazon_AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white" />][aws] [<img src="https://img.shields.io/badge/microsoft%20azure-0089D6?style=for-the-badge&logo=microsoft-azure&logoColor=white" />][azure]
 
 ###### Social Media
 
@@ -43,6 +45,7 @@
 <br />
 
 [LearnJavaScript]: https://github.com/Superklok/LearnJavaScript
+[UltraMPV]: https://github.com/Superklok/UltraMPV
 [superkloklabs]: https://github.com/Superklok/SuperklokLabs
 [swingcars]: https://github.com/Superklok/SwingcarsDotNet
 [cryptostats]: https://github.com/Superklok/ReactCryptoStats
@@ -53,6 +56,8 @@
 [trevmorin]: https://github.com/Superklok/TrevMorinDotCom
 [candycrush]: https://github.com/Superklok/ReactCandyCrush
 [dockerhub]: https://hub.docker.com/u/superklok
+[downloadMusic]: https://superklok.bandcamp.com
+[buyMusic]: https://www.pond5.com/artist/superklok
 [superklok]: https://superklok.com/
 [javascript]: https://developer.mozilla.org/en-US/docs/Web/JavaScript
 [css]: https://developer.mozilla.org/en-US/docs/Web/CSS
@@ -68,8 +73,8 @@
 [materialui]: https://v4.mui.com/getting-started/installation/
 [chartjs]: https://www.chartjs.org/docs/latest/getting-started/installation.html
 [express]: https://expressjs.com/en/guide/routing.html
-[bootstrap]: https://getbootstrap.com/docs/5.0/getting-started/introduction/
-[node]: https://nodejs.org/en/docs/guides/
+[bootstrap]: https://getbootstrap.com/docs/5.3/getting-started/introduction/
+[node]: https://nodejs.org/docs/latest/api/
 [npm]: https://docs.npmjs.com/cli/v7/commands/npm
 [kubernetes]: https://kubernetes.io/docs/home/
 [docker]: https://docs.docker.com/
@@ -77,6 +82,7 @@
 [letsencrypt]: https://certbot.eff.org/
 [vultr]: https://www.vultr.com/
 [aws]: https://aws.amazon.com/
+[azure]: https://learn.microsoft.com/en-ca/azure/
 [youtube]: https://www.youtube.com/channel/UCNnuDVs9xXqT5PrbL-uP7Vw/featured
 [tiktok]: https://www.tiktok.com/@superklok?
 [instagram]: https://www.instagram.com/superkloklabs/
