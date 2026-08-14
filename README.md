@@ -1,5 +1,6 @@
 # :boom: Welcome to Superklok Labs! :dash:
 
+### :money_with_wings: FREE 100% Commercially Usable [Character][Character] & [Style][Style] LoRAs! :sun_with_face:
 ### :rocket: Ace coding interviews with this [FREE JavaScript Course][LearnJavaScript] :100:
 ### :tv: Try the [BEST 4K video player][UltraMPV] in the world! :computer:
 <br />
@@ -44,6 +45,8 @@
 <br />
 <br />
 
+[Character]: https://github.com/Superklok/SunnyChuxemLoRA
+[Style]: https://github.com/Superklok/SuperklokStyleLoRA
 [LearnJavaScript]: https://github.com/Superklok/LearnJavaScript
 [UltraMPV]: https://github.com/Superklok/UltraMPV
 [superkloklabs]: https://github.com/Superklok/SuperklokLabs
