@@ -1,30 +1,33 @@
 # :boom: Welcome to Superklok Labs! :dash:
 
+### :video_game: Play the [OFFICIAL TrenchPetals Game][TrenchPetals] or build something new! :joystick:
+### :paintbrush: Generate your own [Character Portraits & Turnaround Sheets][demo] :framed_picture:
 ### :money_with_wings: FREE 100% Commercially Usable [Character][Character] & [Style][Style] LoRAs! :sun_with_face:
 ### :rocket: Ace coding interviews with this [FREE JavaScript Course][LearnJavaScript] :100:
-### :tv: Try the [BEST 4K video player][UltraMPV] in the world! :computer:
+### :tv: Stream from the [BEST 4K Video Player][UltraMPV] in the world! :computer:
 <br />
 
-## :derelict_house: Take a peek at a few experiments while you're here:
+## :derelict_house: Take a peek at a few experiments:
 
-#### - :alembic: An example of a [business website][superkloklabs] :test_tube:
-#### - :oncoming_automobile: A vehicle swapping [social network][swingcars] :flying_saucer:
-#### - :coin: Cryptocurrency statistical analysis [React app][cryptostats] :chart:
-#### - :flight_departure: Aircraft wheel change [educational site][jetwheelreel] :flight_arrival:
-#### - :satellite: Parody newspaper [social network][currentcourant] :artificial_satellite:
-#### - :pager: A task tracking [React app][tasktracker] :scroll:
-#### - :convenience_store: Restaurant website [sandwich builder][sliderpiler] :hamburger:
-#### - :milky_way: Sample web design [portfolio site][trevmorin] :stars:
-#### - :candy: Candy Crush turned into a [React app][candycrush] :lollipop:
+#### - :soap: 100% Commercially Usable [Image Cleaner][imagecleaner] :bubbles:
+#### - :alembic: Production-grade [Business Website][superkloklabs] :test_tube:
 #### - :whale2: Latest containers on [Docker Hub][dockerhub] :package:
-#### - :cd: Download the [Superklok discography][downloadMusic] :loud_sound:
+#### - :cd: Download the [Superklok Discography][downloadMusic] :loud_sound:
 #### - :dvd: Commercially license [Superklok Music][buyMusic] :dollar:
+
+<br />
+
+## :convenience_store: OFFICIAL Superklok Labs Online Stores
+
+#### - :shopping_cart: [Contra][contra] Digital Products & Contracting :shopping:
+#### - :briefcase: [Upwork][upwork] Contracting :scroll:
+#### - 🪎 [Gumroad][gumroad] Digital Products :gem:
 
 <br />
 
 ###### Languages
 
-[<img src="https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E" />][javascript] [<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />][css] [<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />][html] [<img src="https://img.shields.io/badge/json-5E5C5C?style=for-the-badge&logo=json&logoColor=white" />][json] [<img src="https://img.shields.io/badge/Markdown-000000?style=for-the-badge&logo=markdown&logoColor=white" />][markdown]
+[<img src="https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E" />][javascript] [<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />][css] [<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />][html] [<img src="https://img.shields.io/badge/python-%233670A0.svg?style=for-the-badge&logo=python&logoColor=ffdd54" />][python] [<img src="https://img.shields.io/badge/json-5E5C5C?style=for-the-badge&logo=json&logoColor=white" />][json] [<img src="https://img.shields.io/badge/Markdown-000000?style=for-the-badge&logo=markdown&logoColor=white" />][markdown]
 
 ###### Databases
 
@@ -45,24 +48,22 @@
 <br />
 <br />
 
-[Character]: https://github.com/Superklok/SunnyChuxemLoRA
-[Style]: https://github.com/Superklok/SuperklokStyleLoRA
+[TrenchPetals]: https://github.com/Superklok/TrenchPetals
+[demo]: https://github.com/Superklok/NonCommercialDEMO
+[Character]: https://github.com/Superklok/SunnyChuxemLoRAv2
+[Style]: https://github.com/Superklok/SuperklokStyleLoRAv2
 [LearnJavaScript]: https://github.com/Superklok/LearnJavaScript
 [UltraMPV]: https://github.com/Superklok/UltraMPV
+[imagecleaner]: https://github.com/Superklok/ImageCleaner
 [superkloklabs]: https://github.com/Superklok/SuperklokLabs
-[swingcars]: https://github.com/Superklok/SwingcarsDotNet
-[cryptostats]: https://github.com/Superklok/ReactCryptoStats
-[jetwheelreel]: https://github.com/Superklok/JetWheelReelDotCom
-[currentcourant]: https://github.com/Superklok/CurrentCourantDotCom
-[tasktracker]: https://github.com/Superklok/ReactTaskTracker
-[sliderpiler]: https://github.com/Superklok/SliderPilerDotCom
-[trevmorin]: https://github.com/Superklok/TrevMorinDotCom
-[candycrush]: https://github.com/Superklok/ReactCandyCrush
 [dockerhub]: https://hub.docker.com/u/superklok
 [downloadMusic]: https://superklok.bandcamp.com
 [buyMusic]: https://www.pond5.com/artist/superklok
-[superklok]: https://superklok.com/
+[contra]: https://contra.com/superklok/products
+[upwork]: https://www.upwork.com/freelancers/~01a2b86360ffeb733e
+[gumroad]: https://superklok.gumroad.com/
 [javascript]: https://developer.mozilla.org/en-US/docs/Web/JavaScript
+[python]: https://docs.python.org/
 [css]: https://developer.mozilla.org/en-US/docs/Web/CSS
 [html]: https://developer.mozilla.org/en-US/docs/Web/HTML
 [json]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/JSON
@@ -72,7 +73,7 @@
 [react]: https://react.dev/
 [next]: https://nextjs.org/docs
 [redux]: https://react-redux.js.org/introduction/getting-started
-[reactrouter]: https://reactrouter.com/en/main/start/overview
+[reactrouter]: https://reactrouter.com/home
 [materialui]: https://v4.mui.com/getting-started/installation/
 [chartjs]: https://www.chartjs.org/docs/latest/getting-started/installation.html
 [express]: https://expressjs.com/en/guide/routing.html
@@ -86,7 +87,7 @@
 [vultr]: https://www.vultr.com/
 [aws]: https://aws.amazon.com/
 [azure]: https://learn.microsoft.com/en-ca/azure/
-[youtube]: https://www.youtube.com/channel/UCNnuDVs9xXqT5PrbL-uP7Vw/featured
+[youtube]: https://www.youtube.com/@superklok
 [tiktok]: https://www.tiktok.com/@superklok?
 [instagram]: https://www.instagram.com/superkloklabs/
 [soundcloud]: https://soundcloud.com/user-166803901
